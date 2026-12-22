@@ -1,0 +1,1 @@
+# Heimdall-QT6-Wayland-AppImage
